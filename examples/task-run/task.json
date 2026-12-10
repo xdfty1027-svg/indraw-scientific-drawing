@@ -1,0 +1,14 @@
+{
+  "request": "Draw ethanol and export an editable InDraw document and a vector figure.",
+  "kind": "structures",
+  "structures": [
+    {
+      "name": "ethanol",
+      "smiles": "CCO"
+    }
+  ],
+  "formats": [
+    "int",
+    "svg"
+  ]
+}

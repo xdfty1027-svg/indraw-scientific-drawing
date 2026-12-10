@@ -1,0 +1,79 @@
+{
+  "default": {
+    "background": "#ffffff",
+    "structure": "#000000",
+    "latin_font": "Arial",
+    "alternative_latin_font": "Times New Roman",
+    "chinese_font": "宋体",
+    "geometry": "use document bond and arrow settings consistently",
+    "layout": [
+      "horizontal",
+      "vertical",
+      "grid",
+      "panel"
+    ],
+    "review": [
+      "labels",
+      "clipping",
+      "spacing",
+      "alignment"
+    ]
+  },
+  "profiles": {
+    "ACS": {
+      "source": "InDraw 8.2.3 > 当前文件样式 > ACS Document 1996",
+      "native_parameters": {
+        "chemicalBond": {
+          "unit": "pt",
+          "angle": 120,
+          "spacingMode": "percent",
+          "spaceRatio": 18,
+          "spaceAbsolute": 2.592,
+          "bondLength": 14.4,
+          "boldWidth": 2,
+          "lineWidth": 0.6,
+          "hashWidth": 1.9
+        },
+        "arrow": {
+          "unit": "pt",
+          "defaultLength": 20.160000000000004,
+          "lineWidth": 0.6999999999999998,
+          "headWidth": 2.94
+        },
+        "shape": {
+          "unit": "pt",
+          "defaultLength": 20.160000000000004,
+          "defaultWidth": 10.080000000000002,
+          "lineWidth": 0.6
+        },
+        "stereo": {
+          "bold": false,
+          "fontFamily": "Arial",
+          "fontSize": 8,
+          "italic": true,
+          "parentheses": true
+        },
+        "text": {
+          "atomTextFontFamily": "Arial",
+          "atomTextFontSize": 10,
+          "textFontSize": 10,
+          "textFontFamily": "Arial, Microsoft YaHei"
+        }
+      },
+      "native_marker": {
+        "isACS": true,
+        "format": "96"
+      }
+    },
+    "Nature": {
+      "source": "user-supplied journal template required"
+    },
+    "Science": {
+      "source": "user-supplied journal template required"
+    },
+    "Cell": {
+      "source": "user-supplied journal template required"
+    }
+  },
+  "application": "Design targets for Codex and the InDraw editor; file conversion preserves the application style unless separately applied and verified."
+}

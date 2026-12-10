@@ -1,0 +1,11 @@
+{
+  "examples\\lipids\\fatty-acids.mol": true,
+  "examples\\glucans\\beta-linkages-top.mol": true,
+  "examples\\glucans\\amylopectin-branch.mol": true,
+  "examples\\projections\\beta-D-glucose-Haworth-oriented.mol": true,
+  "examples\\projections\\D-glucose-Fischer-oriented.mol": true,
+  "individual_amino_acids": {
+    "count": 20,
+    "matched": 20
+  }
+}

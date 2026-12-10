@@ -1,0 +1,1123 @@
+[
+  {
+    "name": "ethanol",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        508,
+        206
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C2H6O",
+      "components": 1
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "phenol-acetamide",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        1576,
+        370
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C8H11NO2",
+      "components": 2
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "beta-D-glucopyranose",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        846,
+        607
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C6H12O6",
+      "components": 1
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "amylose-fragment",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        1573,
+        858
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C18H32O16",
+      "components": 1
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "mixed-beta-glucan-fragment",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        1611,
+        774
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C18H32O16",
+      "components": 1
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "disulfide",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 1,
+      "vector": true,
+      "pixels": [
+        2683,
+        1124
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "expected_arrows": 1
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "amino-acids-20",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 0,
+      "vector": true,
+      "pixels": [
+        5738,
+        3112
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "formula": "C107H197N29O49S2",
+      "components": 20
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "route",
+    "purpose": "科研结构或反应案例",
+    "method": "标准交换文件 → InDraw → 另存为",
+    "parameters": [
+      "source",
+      "output",
+      "formats"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": {
+      "native": true,
+      "arrows": 3,
+      "vector": true,
+      "pixels": [
+        3688,
+        393
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "graph_stereo_roundtrip": true,
+      "expected_arrows": 3
+    },
+    "limitations": "分子图比较范围为输入与回读结果；反应箭头、标签、糖链构型和分面视觉质量另行复核。"
+  },
+  {
+    "name": "保存 int",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "int"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 8",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 svg",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "svg"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 8",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 png",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "png"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 8",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 mol",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "mol"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 8",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 sdf",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "sdf"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 1",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 jpg",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "jpg"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 1",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "原生 TIFF",
+    "purpose": "原生栅格导出",
+    "method": "Save As TIFF",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "当前环境不支持",
+    "evidence": "8.2.3 输出具有 PNG 文件头；使用外部导出脚本生成真正的 TIFF",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 cdxml",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "cdxml"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 1",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "保存 cdx",
+    "purpose": "原生、图像或结构交换",
+    "method": "indraw_controller.convert",
+    "parameters": [
+      "source",
+      "output",
+      "cdx"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "Save As；产物 1",
+    "limitations": "Windows 交互桌面"
+  },
+  {
+    "name": "原子与成键",
+    "purpose": "原子与成键的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "同位素",
+    "purpose": "同位素的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "形式电荷",
+    "purpose": "形式电荷的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "自由基",
+    "purpose": "自由基的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "芳香与凯库勒式切换",
+    "purpose": "芳香与凯库勒式切换的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "多中心连接",
+    "purpose": "多中心连接的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "可变连接点",
+    "purpose": "可变连接点的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "立体粗键",
+    "purpose": "立体粗键的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "切断键",
+    "purpose": "切断键的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "官能团取代基",
+    "purpose": "官能团取代基的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "电子云与轨道",
+    "purpose": "电子云与轨道的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "反应式美化",
+    "purpose": "反应式美化的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "反应箭头和电子流",
+    "purpose": "反应箭头和电子流的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "局部配色",
+    "purpose": "局部配色的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "旋转镜像",
+    "purpose": "旋转镜像的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "模板",
+    "purpose": "模板的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "仪器素材",
+    "purpose": "仪器素材的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "结构物性",
+    "purpose": "结构物性的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "按结构设置样式",
+    "purpose": "按结构设置样式的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "等距排列",
+    "purpose": "等距排列的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "立体结构和PDB",
+    "purpose": "立体结构和PDB的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "InTable 表格",
+    "purpose": "InTable 表格的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "InSequence 序列",
+    "purpose": "InSequence 序列的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "Office OLE 回写",
+    "purpose": "Office OLE 回写的编辑或显示",
+    "method": "在对应原生工具上验证",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南或更新清单",
+    "limitations": "无独立自动化验收"
+  },
+  {
+    "name": "名称转结构",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "结构转名称",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "InChI转换",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "CAS查询",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "AI结构识别",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "NMR预测",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "pKa预测",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "ADMET预测",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "投料计算",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "Reaxys检索",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "云端存取",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "图像识别API",
+    "purpose": "智能查询或转换",
+    "method": "核对客户端菜单、联网和账户权益",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "官方指南；CAS 单独调用未确认",
+    "limitations": "未执行联网服务或计费操作"
+  },
+  {
+    "name": "磷脂膜示意",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "磷脂",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "聚合物重复单元",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "嵌段聚合物",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "氢键",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "配位结构",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "糖链交联",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "蛋白交联",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "网格分面",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "自动避让",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "Nature样式",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "Science样式",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "Cell样式",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "EMF",
+    "purpose": "用户指定的探索项目",
+    "method": "需检查当前菜单或模板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "尚未找到可靠的调用方式",
+    "evidence": "需求清单",
+    "limitations": "无已验证的专用适配器"
+  },
+  {
+    "name": "模板库 BioArt",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/BioArt",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 Microorganisms",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/Microorganisms",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 Organells",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/Organells",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 anatomy",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/anatomy",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 animals",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/animals",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 antibodies",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/antibodies",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 bioArt-2",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/bioArt-2",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 bio_instruments",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/bio_instruments",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 bugs",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/bugs",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 chem-symbols",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/chem-symbols",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "模板库 chemicals",
+    "purpose": "选择科研图形模板",
+    "method": "原生模板面板",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "需要用户授权或人工辅助",
+    "evidence": "安装资源 templates/chemicals",
+    "limitations": "资源存在，具体操作待验证"
+  },
+  {
+    "name": "V3000 MOL",
+    "purpose": "V3000 MOL",
+    "method": "Save As → MDL Molfile V3000",
+    "parameters": [
+      "source"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/v3000/ethanol.v3000.mol",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "20种氨基酸独立批处理",
+    "purpose": "20种氨基酸独立批处理",
+    "method": "batch_drawing.run",
+    "parameters": [
+      "smiles",
+      "name"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/amino-individual/020-Y/validation.json",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "脂肪酸横向排版",
+    "purpose": "脂肪酸横向排版",
+    "method": "arrange.arrange 与 InDraw",
+    "parameters": [
+      "layout",
+      "gap"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/lipids/fatty-acids.int",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "支链淀粉分支片段",
+    "purpose": "支链淀粉分支片段",
+    "method": "MOL → InDraw",
+    "parameters": [
+      "source"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/glucans/amylopectin-branch.int",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "混合糖苷键位置标注",
+    "purpose": "混合糖苷键位置标注",
+    "method": "CDXML → InDraw",
+    "parameters": [
+      "source"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/glucans/beta-linkages-top.int",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "Fischer取向 D-葡萄糖",
+    "purpose": "Fischer取向 D-葡萄糖",
+    "method": "显式氢和手性 MOL → InDraw",
+    "parameters": [
+      "source"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/projections/D-glucose-Fischer-oriented.mol",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "Haworth取向 β-D-葡萄糖",
+    "purpose": "Haworth取向 β-D-葡萄糖",
+    "method": "带立体标记的平面环 MOL → InDraw",
+    "parameters": [
+      "source"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/projections/beta-D-glucose-Haworth-oriented.mol",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "ACS Document 1996",
+    "purpose": "ACS Document 1996",
+    "method": "当前文件样式菜单",
+    "parameters": [
+      "profile"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/acs/002-alanine.int",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "结构自动美化",
+    "purpose": "结构自动美化",
+    "method": "layout_optimizer.clean",
+    "parameters": [],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/cleanup/ethanol.int",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "Excel批量",
+    "purpose": "Excel批量",
+    "method": "batch_drawing.run",
+    "parameters": [
+      "name",
+      "smiles"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/excel-run/002-alanine/validation.json",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "白底600 dpi PNG",
+    "purpose": "白底600 dpi PNG",
+    "method": "export_files.render",
+    "parameters": [
+      "svg",
+      "dpi"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/formats/ethanol-600.png",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "白底1200 dpi TIFF",
+    "purpose": "白底1200 dpi TIFF",
+    "method": "export_files.render",
+    "parameters": [
+      "svg",
+      "dpi"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/formats/ethanol-1200.tiff",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  },
+  {
+    "name": "PDF",
+    "purpose": "PDF",
+    "method": "export_pdf.export",
+    "parameters": [
+      "svg"
+    ],
+    "version": "8.2.3；最低兼容版本未测",
+    "status": "已实现并通过实际测试",
+    "evidence": "examples/formats/ethanol.pdf",
+    "limitations": "ACS 使用软件内置模板；PDF 由 Edge 输出，高清栅格使用 ImageMagick 和 Pillow；保留 INT 用于化学编辑。"
+  }
+]

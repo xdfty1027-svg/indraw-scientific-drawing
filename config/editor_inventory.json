@@ -1,0 +1,100 @@
+{
+  "executable": "~\\AppData\\Local\\Programs\\InDraw\\indraw.exe",
+  "version": "8.2.3.0",
+  "os": "Windows-10-10.0.26300-SP0",
+  "examples": [
+    "1.pdb",
+    "2.pdb",
+    "3.pdb",
+    "4.pdb"
+  ],
+  "config_files": [
+    "helm.json",
+    "InDrawUserData.json",
+    "openHistory.json",
+    "setting.json",
+    "styleSetting.json"
+  ],
+  "type_library": {
+    "_ICHelloWorldEvents": [],
+    "CHelloWorld": [],
+    "ICHelloWorld": [
+      "QueryInterface",
+      "AddRef",
+      "Release",
+      "GetTypeInfoCount",
+      "GetTypeInfo",
+      "GetIDsOfNames",
+      "Invoke",
+      "DoPaste",
+      "Read",
+      "Write",
+      "GetContextSize",
+      "Copy"
+    ],
+    "IInDrawOleBridge2": [
+      "QueryInterface",
+      "AddRef",
+      "Release",
+      "GetTypeInfoCount",
+      "GetTypeInfo",
+      "GetIDsOfNames",
+      "Invoke",
+      "SubmitSnapshot",
+      "RefreshActivationPolicy"
+    ],
+    "_IEleconmentEvents": [],
+    "Eleconment": [],
+    "IEleconment": [
+      "QueryInterface",
+      "AddRef",
+      "Release",
+      "GetTypeInfoCount",
+      "GetTypeInfo",
+      "GetIDsOfNames",
+      "Invoke",
+      "DoPaste",
+      "Read",
+      "Write",
+      "GetContextSize",
+      "Copy"
+    ]
+  },
+  "resources": [
+    "app-update.yml",
+    "app.asar",
+    "app.asar.unpacked",
+    "examples",
+    "indraw-suffix.ico",
+    "lib",
+    "tools"
+  ],
+  "views": [
+    "3d",
+    "admet",
+    "admet-field-desc",
+    "draw",
+    "draw-shortcut",
+    "home",
+    "home-new-tab-dropdown",
+    "home-overflow-menu",
+    "insequence",
+    "intable"
+  ],
+  "html_labels": {
+    "views/3d/build/viewer/index.html": [],
+    "views/admet-field-desc/index.html": [],
+    "views/admet/index.html": [],
+    "views/draw/index.html": [
+      "拖拽整个区域"
+    ],
+    "views/draw/index_helm.html": [
+      "todo"
+    ],
+    "views/home/index.html": [
+      "InAI"
+    ],
+    "views/insequence/index.html": [],
+    "views/intable/dist/index.html": []
+  }
+}

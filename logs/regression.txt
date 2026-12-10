@@ -1,0 +1,10 @@
+test_formats (test_regression.Regression) ... ok
+test_no_silent_style_loss (test_regression.Regression) ... ok
+test_raster_dpi (test_regression.Regression) ... ok
+test_refuse_collision (test_regression.Regression) ... ok
+test_target (test_regression.Regression) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.621s
+
+OK

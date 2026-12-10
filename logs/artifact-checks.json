@@ -1,0 +1,128 @@
+{
+  "ethanol": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      508,
+      206
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C2H6O",
+    "components": 1
+  },
+  "phenol-acetamide": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      1576,
+      370
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C8H11NO2",
+    "components": 2
+  },
+  "beta-D-glucopyranose": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      846,
+      607
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C6H12O6",
+    "components": 1
+  },
+  "amylose-fragment": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      1573,
+      858
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C18H32O16",
+    "components": 1
+  },
+  "mixed-beta-glucan-fragment": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      1611,
+      774
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C18H32O16",
+    "components": 1
+  },
+  "disulfide": {
+    "native": true,
+    "arrows": 1,
+    "vector": true,
+    "pixels": [
+      2683,
+      1124
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "expected_arrows": 1
+  },
+  "amino-acids-20": {
+    "native": true,
+    "arrows": 0,
+    "vector": true,
+    "pixels": [
+      5738,
+      3112
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "formula": "C107H197N29O49S2",
+    "components": 20
+  },
+  "route": {
+    "native": true,
+    "arrows": 3,
+    "vector": true,
+    "pixels": [
+      3688,
+      393
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "graph_stereo_roundtrip": true,
+    "expected_arrows": 3
+  }
+}

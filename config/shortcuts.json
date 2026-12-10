@@ -1,0 +1,1 @@
+{"save_as":{"keys":"Ctrl+Shift+S","observed_versions":["8.2.2","8.2.3"],"expected":"InDraw-owned Save As dialog"},"select_all":{"keys":"Ctrl+A","observed_versions":["8.2.3"],"expected":"selection in active drawing copy"}}

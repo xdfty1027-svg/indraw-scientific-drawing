@@ -1,0 +1,82 @@
+[
+  {
+    "name": "A",
+    "smiles": "C[C@H](N)C(=O)O"
+  },
+  {
+    "name": "C",
+    "smiles": "N[C@@H](CS)C(=O)O"
+  },
+  {
+    "name": "D",
+    "smiles": "N[C@@H](CC(=O)O)C(=O)O"
+  },
+  {
+    "name": "E",
+    "smiles": "N[C@@H](CCC(=O)O)C(=O)O"
+  },
+  {
+    "name": "F",
+    "smiles": "N[C@@H](Cc1ccccc1)C(=O)O"
+  },
+  {
+    "name": "G",
+    "smiles": "NCC(=O)O"
+  },
+  {
+    "name": "H",
+    "smiles": "N[C@@H](Cc1c[nH]cn1)C(=O)O"
+  },
+  {
+    "name": "I",
+    "smiles": "CC[C@H](C)[C@H](N)C(=O)O"
+  },
+  {
+    "name": "K",
+    "smiles": "NCCCC[C@H](N)C(=O)O"
+  },
+  {
+    "name": "L",
+    "smiles": "CC(C)C[C@H](N)C(=O)O"
+  },
+  {
+    "name": "M",
+    "smiles": "CSCC[C@H](N)C(=O)O"
+  },
+  {
+    "name": "N",
+    "smiles": "NC(=O)C[C@H](N)C(=O)O"
+  },
+  {
+    "name": "P",
+    "smiles": "O=C(O)[C@@H]1CCCN1"
+  },
+  {
+    "name": "Q",
+    "smiles": "NC(=O)CC[C@H](N)C(=O)O"
+  },
+  {
+    "name": "R",
+    "smiles": "N=C(N)NCCC[C@H](N)C(=O)O"
+  },
+  {
+    "name": "S",
+    "smiles": "N[C@@H](CO)C(=O)O"
+  },
+  {
+    "name": "T",
+    "smiles": "C[C@@H](O)[C@H](N)C(=O)O"
+  },
+  {
+    "name": "V",
+    "smiles": "CC(C)[C@H](N)C(=O)O"
+  },
+  {
+    "name": "W",
+    "smiles": "N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O"
+  },
+  {
+    "name": "Y",
+    "smiles": "N[C@@H](Cc1ccc(O)cc1)C(=O)O"
+  }
+]
